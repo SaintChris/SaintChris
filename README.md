@@ -6,7 +6,7 @@ I keep production Linux, Docker and CI running, and I build AI-powered automatio
 
 **Current role:** IoT & AI Technician at IREE Solar, Jamaica. DevOps & AI Automation is the discipline, not the job title.
 
-**Open to:** remote roles as a Cloud Support Engineer, DevOps or Platform Engineer, or AI Automation Engineer. Worldwide, Americas, or contract work.
+**Open to:** junior and early-career remote roles as a DevOps or Platform Engineer, Cloud Support Engineer, or AI Automation Engineer. Worldwide, Americas, or contract work. My resume is available on request through [LinkedIn](https://www.linkedin.com/in/alex-bogle/).
 
 ## Work at IREE Solar
 
@@ -67,7 +67,12 @@ In review:
 - **AI and data:** Grok, Open WebUI, hybrid search (BM25 and embeddings) with a reranker, evaluation sets with baselines, prompt and output guards, AI coding agents (Claude Code, Codex, Grok).
 - **Energy systems:** Tesla Powerhub and Powerwall, Fronius, eGauge, WeCo, solar and battery monitoring, outage and reserve analysis.
 - **Foundation:** device and firmware troubleshooting, networking diagnostics.
-- **Learning now:** Terraform and AWS Cloud Practitioner (December 2026), then Ansible and AWS Solutions Architect Associate (first half of 2027), then Kubernetes basics (Q3 2027). These are study goals, not experience yet.
+- **Learning now:** Terraform and AWS Cloud Practitioner (December 2026), then Kubernetes basics on a k3s homelab (Q1 2027), then Ansible beyond the check-mode runs I already use at work, and AWS Solutions Architect Associate (first half of 2027). These are study goals, not experience yet.
+
+## Certifications and training
+
+- Google IT Support Professional Certificate.
+- Basic Electricity course, Vector Technology Institute (passed).
 
 ## Links
 
